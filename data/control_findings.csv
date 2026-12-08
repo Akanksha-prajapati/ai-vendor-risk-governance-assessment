@@ -1,0 +1,47 @@
+finding_id,vendor_id,control_domain,severity,status,days_open
+FND-5000,VND-1000,Access Control & IAM,High,Overdue,15
+FND-5001,VND-1001,Data Privacy & Residency,Medium,In Remediation,35
+FND-5002,VND-1002,AI/Model Governance,Low,Closed,73
+FND-5003,VND-1003,Incident Response,Critical,Overdue,68
+FND-5004,VND-1004,Business Continuity,High,Open,118
+FND-5005,VND-1005,Access Control & IAM,Medium,In Remediation,130
+FND-5006,VND-1006,Data Privacy & Residency,Low,Closed,42
+FND-5007,VND-1007,AI/Model Governance,Critical,Overdue,159
+FND-5008,VND-1008,Incident Response,High,Open,30
+FND-5009,VND-1009,Business Continuity,Medium,In Remediation,79
+FND-5010,VND-1010,Access Control & IAM,Low,Closed,121
+FND-5011,VND-1011,Data Privacy & Residency,Critical,Overdue,13
+FND-5012,VND-1012,AI/Model Governance,High,Overdue,103
+FND-5013,VND-1013,Incident Response,Medium,In Remediation,84
+FND-5014,VND-1014,Business Continuity,Critical,Closed,71
+FND-5015,VND-1015,Access Control & IAM,Critical,Overdue,103
+FND-5016,VND-1016,Data Privacy & Residency,High,Open,104
+FND-5017,VND-1017,AI/Model Governance,Medium,In Remediation,64
+FND-5018,VND-1018,Incident Response,Low,Closed,146
+FND-5019,VND-1019,Business Continuity,Critical,Overdue,140
+FND-5020,VND-1020,Access Control & IAM,Critical,Open,40
+FND-5021,VND-1021,Data Privacy & Residency,Medium,In Remediation,49
+FND-5022,VND-1022,AI/Model Governance,Low,Closed,45
+FND-5023,VND-1023,Incident Response,Critical,Overdue,15
+FND-5024,VND-1024,Business Continuity,High,Overdue,75
+FND-5025,VND-1025,Access Control & IAM,Medium,In Remediation,84
+FND-5026,VND-1026,Data Privacy & Residency,Low,Closed,13
+FND-5027,VND-1027,AI/Model Governance,Critical,Overdue,88
+FND-5028,VND-1028,Incident Response,High,Open,143
+FND-5029,VND-1029,Business Continuity,Medium,In Remediation,127
+FND-5030,VND-1030,Access Control & IAM,Low,Closed,122
+FND-5031,VND-1031,Data Privacy & Residency,Critical,Overdue,103
+FND-5032,VND-1032,AI/Model Governance,High,Open,71
+FND-5033,VND-1033,Incident Response,Medium,In Remediation,88
+FND-5034,VND-1034,Business Continuity,Low,Closed,145
+FND-5035,VND-1035,Access Control & IAM,Critical,Overdue,35
+FND-5036,VND-1036,Data Privacy & Residency,High,Overdue,53
+FND-5037,VND-1037,AI/Model Governance,Medium,In Remediation,142
+FND-5038,VND-1038,Incident Response,Low,Closed,79
+FND-5039,VND-1039,Business Continuity,Critical,Overdue,127
+FND-5040,VND-1040,Access Control & IAM,High,Open,77
+FND-5041,VND-1041,Data Privacy & Residency,Medium,In Remediation,28
+FND-5042,VND-1042,AI/Model Governance,Low,Closed,29
+FND-5043,VND-1043,Incident Response,Critical,Overdue,122
+FND-5044,VND-1044,Business Continuity,Critical,Open,149
+FND-9991,VND-9999,Access Control & IAM,High,Open,45

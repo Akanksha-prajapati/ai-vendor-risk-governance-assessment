@@ -1,0 +1,63 @@
+vendor_id,vendor_name,industry,country,data_classification,risk_tier,annual_contract_value_usd,days_since_last_assessment,soc2_status,iso27001_status,genai_usage_type,historical_incidents_12m,sla_breach_pct,contact_email,tax_registration_id
+VND-1000,CloudPulse Systems,Cloud & SaaS,India,Restricted (PII/Financial),Tier 1 - Critical,99468.26,740,Not Applicable,Expired,None,0,20.94,risk@cloudpulsesy.com,TAX-100000
+VND-1001,FinBridge Ledger,IT Managed Services,United States,Confidential,Tier 3 - Moderate,336557.32,60,Valid,Certified,None,0,1.2,risk@finbridgeled.com,TAX-100037
+VND-1002,Vanguard CyberOps,FinTech & Payments,United Kingdom,,Tier 2 - High,77192.79,120,Valid,None,None,0,5.28,risk@vanguardcybe.com,TAX-100074
+VND-1003,SwiftFreight Global,Logistics & Supply Chain,Germany,Public,Tier 3 - Moderate,27107.51,740,Pending,None,None,0,3.18,risk@cloudpulsesystems.com,TAX-100111
+VND-1004,ApexHR Solutions,Consulting & Advisory,Singapore,Restricted (PII/Financial),Tier 1 - Critical,21298.87,520,Valid,Expired,None,0,8.83,risk@apexhrsoluti.com,TAX-100148
+VND-1005,DataVault Analytics,Facilities & Security,India,Confidential,Tier 3 - Moderate,54264.25,25,Valid,Certified,None,1,14.22,invalid-email-format,TAX-100185
+VND-1006,SecureShield Corp,Cloud & SaaS,United States,Internal,Tier 2 - High,28945.66,740,Not Applicable,Certified,None,1,12.74,risk@secureshield.com,
+VND-1007,NexusPay India,IT Managed Services,United Kingdom,Public,Tier 3 - Moderate,-5000.0,60,Valid,Certified,None,1,9.25,risk@nexuspayindi.com,TAX-100259
+VND-1008,Meridian Advisory,FinTech & Payments,Germany,Restricted (PII/Financial),Tier 1 - Critical,272470.7,210,Not Applicable,Certified,Internal Copilots,0,12.71,risk@meridianadvi.com,TAX-100296
+VND-1009,CoreInfra Networks,Logistics & Supply Chain,Singapore,Restricted (PII/Financial),Tier 3 - Moderate,443627.8,480,Expired,None,Customer-Facing LLM,0,16.67,risk@coreinfranet.com,TAX-100333
+VND-1010,Kinetix Supply,Consulting & Advisory,India,Internal,Tier 2 - High,308034.41,60,Pending,Expired,Customer-Facing LLM,1,21.95,risk@kinetixsuppl.com,TAX-100370
+VND-1011,AegisCompliance Ltd,Facilities & Security,United States,,Tier 3 - Moderate,369842.09,25,Valid,Certified,None,0,1.7,risk@aegiscomplia.com,TAX-100407
+VND-1012,BrightPath Learning,Cloud & SaaS,United Kingdom,Restricted (PII/Financial),Tier 1 - Critical,233535.66,120,Pending,None,None,0,12.26,risk@brightpathle.com,TAX-100444
+VND-1013,OmniChannel RetailTech,IT Managed Services,Germany,Confidential,Tier 3 - Moderate,73792.67,520,Valid,Certified,Internal Copilots,1,35.0,risk@omnichannelr.com,TAX-100481
+VND-1014,Veritas AuditSoft,FinTech & Payments,Singapore,Internal,Tier 2 - High,97534.1,210,Expired,Expired,None,1,15.58,risk@veritasaudit.com,TAX-100518
+VND-1015,PulseMed HealthTech,Logistics & Supply Chain,India,Public,Tier 3 - Moderate,18010.85,120,Valid,Expired,None,1,6.34,risk@pulsemedheal.com,TAX-100555
+VND-1016,StratosEdge Cloud,Consulting & Advisory,United States,Restricted (PII/Financial),Tier 1 - Critical,480514.27,520,Valid,Expired,Customer-Facing LLM,0,4.06,risk@stratosedgec.com,TAX-100592
+VND-1017,TerraLogix India,Facilities & Security,United Kingdom,Confidential,Tier 3 - Moderate,430219.4,210,Valid,Certified,Customer-Facing LLM,2,7.14,risk@terralogixin.com,
+VND-1018,CivicGov Systems,Cloud & SaaS,Germany,Internal,Tier 2 - High,34259.44,210,Valid,Certified,Internal Copilots,1,21.32,risk@civicgovsyst.com,TAX-100666
+VND-1019,NovaQuant Financial,IT Managed Services,Singapore,Public,Tier 3 - Moderate,262024.36,210,Not Applicable,Expired,Internal Copilots,0,20.14,invalid-email-format,TAX-100703
+VND-1020,EnterprisePartner_20 Ltd,FinTech & Payments,India,Restricted (PII/Financial),Tier 1 - Critical,104889.75,520,Expired,None,Internal Copilots,0,3.39,risk@enterprisepa.com,TAX-100740
+VND-1021,EnterprisePartner_21 Ltd,Logistics & Supply Chain,United States,Confidential,Tier 3 - Moderate,19430.97,210,Valid,None,Training/Fine-Tuning,1,3.96,risk@enterprisepa.com,TAX-100777
+VND-1022,EnterprisePartner_22 Ltd,Consulting & Advisory,United Kingdom,Internal,Tier 2 - High,9500000.0,520,Valid,Certified,Training/Fine-Tuning,0,13.17,risk@enterprisepa.com,TAX-100814
+VND-1023,EnterprisePartner_23 Ltd,Facilities & Security,Germany,Public,Tier 3 - Moderate,166940.22,25,Expired,None,None,0,7.85,risk@enterprisepa.com,TAX-100851
+VND-1024,EnterprisePartner_24 Ltd,Cloud & SaaS,Singapore,Restricted (PII/Financial),Tier 1 - Critical,95188.62,60,Not Applicable,None,Training/Fine-Tuning,1,16.63,risk@enterprisepa.com,TAX-100888
+VND-1025,EnterprisePartner_25 Ltd,IT Managed Services,India,,Tier 3 - Moderate,300951.51,520,Valid,Certified,None,0,11.79,risk@enterprisepa.com,TAX-100925
+VND-1026,EnterprisePartner_26 Ltd,FinTech & Payments,United States,Internal,Tier 2 - High,175853.86,25,Valid,None,None,0,0.94,risk@enterprisepa.com,TAX-100962
+VND-1027,EnterprisePartner_27 Ltd,Logistics & Supply Chain,United Kingdom,Restricted (PII/Financial),Tier 3 - Moderate,31057.99,480,Expired,Expired,Customer-Facing LLM,2,17.78,risk@enterprisepa.com,TAX-100999
+VND-1028,EnterprisePartner_28 Ltd,Consulting & Advisory,Germany,Restricted (PII/Financial),Tier 1 - Critical,29706.93,25,Pending,None,Customer-Facing LLM,0,18.85,risk@enterprisepa.com,TAX-101036
+VND-1029,EnterprisePartner_29 Ltd,Facilities & Security,Singapore,Confidential,Tier 3 - Moderate,240692.87,210,Valid,None,Customer-Facing LLM,0,7.61,risk@enterprisepa.com,TAX-101073
+VND-1030,EnterprisePartner_30 Ltd,Cloud & SaaS,India,Internal,Tier 2 - High,270272.73,25,Valid,Certified,None,1,5.83,risk@enterprisepa.com,TAX-101110
+VND-1031,EnterprisePartner_31 Ltd,IT Managed Services,United States,Public,Tier 3 - Moderate,49235.05,120,Valid,Expired,Internal Copilots,0,3.43,risk@enterprisepa.com,
+VND-1032,EnterprisePartner_32 Ltd,FinTech & Payments,United Kingdom,Restricted (PII/Financial),Tier 1 - Critical,208495.46,60,Valid,Expired,None,0,0.5,risk@enterprisepa.com,TAX-101184
+VND-1033,EnterprisePartner_33 Ltd,Logistics & Supply Chain,Germany,Confidential,Tier 3 - Moderate,156986.58,740,Valid,None,Training/Fine-Tuning,0,5.46,risk@enterprisepa.com,TAX-101221
+VND-1034,EnterprisePartner_34 Ltd,Consulting & Advisory,Singapore,Internal,Tier 2 - High,19238.46,390,Valid,Certified,Customer-Facing LLM,0,10.43,invalid-email-format,TAX-101258
+VND-1035,EnterprisePartner_35 Ltd,Facilities & Security,India,Public,Tier 3 - Moderate,50159.99,390,Not Applicable,None,Internal Copilots,0,3.49,risk@enterprisepa.com,TAX-101295
+VND-1036,EnterprisePartner_36 Ltd,Cloud & SaaS,United States,Restricted (PII/Financial),Tier 1 - Critical,115864.01,390,Not Applicable,Certified,Training/Fine-Tuning,0,4.32,risk@enterprisepa.com,TAX-101332
+VND-1037,EnterprisePartner_37 Ltd,IT Managed Services,United Kingdom,Confidential,Tier 3 - Moderate,16961.43,520,Valid,Certified,Training/Fine-Tuning,1,2.34,risk@enterprisepa.com,TAX-101369
+VND-1038,EnterprisePartner_38 Ltd,FinTech & Payments,Germany,,Tier 2 - High,215938.24,390,Not Applicable,None,None,0,11.63,risk@enterprisepa.com,TAX-101406
+VND-1039,EnterprisePartner_39 Ltd,Logistics & Supply Chain,Singapore,Public,Tier 3 - Moderate,92794.49,25,Valid,None,Internal Copilots,0,12.66,risk@enterprisepa.com,TAX-101443
+VND-1040,EnterprisePartner_40 Ltd,Consulting & Advisory,India,Restricted (PII/Financial),Tier 1 - Critical,235499.96,25,Valid,None,None,0,4.78,risk@enterprisepa.com,TAX-101480
+VND-1041,EnterprisePartner_41 Ltd,Facilities & Security,United States,Confidential,Tier 3 - Moderate,9500000.0,520,Valid,Certified,None,0,14.61,risk@enterprisepa.com,TAX-101517
+VND-1042,EnterprisePartner_42 Ltd,Cloud & SaaS,United Kingdom,Internal,Tier 2 - High,604449.64,120,Valid,None,None,1,7.49,risk@enterprisepa.com,TAX-101554
+VND-1043,EnterprisePartner_43 Ltd,IT Managed Services,Germany,Public,Tier 3 - Moderate,160279.74,740,Valid,Expired,Customer-Facing LLM,0,13.63,risk@enterprisepa.com,TAX-101591
+VND-1044,EnterprisePartner_44 Ltd,FinTech & Payments,Singapore,Restricted (PII/Financial),Tier 1 - Critical,74371.69,480,Expired,Certified,Customer-Facing LLM,0,11.64,risk@enterprisepa.com,TAX-101628
+VND-1045,EnterprisePartner_45 Ltd,Logistics & Supply Chain,India,Confidential,Tier 3 - Moderate,29566.01,740,Pending,Expired,Internal Copilots,0,11.04,risk@enterprisepa.com,TAX-101665
+VND-1046,EnterprisePartner_46 Ltd,Consulting & Advisory,United States,Internal,Tier 2 - High,326219.01,740,Not Applicable,Expired,Internal Copilots,2,9.21,risk@enterprisepa.com,TAX-101702
+VND-1047,EnterprisePartner_47 Ltd,Facilities & Security,United Kingdom,Public,Tier 3 - Moderate,44341.71,210,Valid,None,Customer-Facing LLM,1,1.55,invalid-email-format,TAX-101739
+VND-1048,EnterprisePartner_48 Ltd,Cloud & SaaS,Germany,Restricted (PII/Financial),Tier 1 - Critical,316701.14,740,Pending,Expired,Customer-Facing LLM,2,3.05,risk@enterprisepa.com,TAX-101776
+VND-1049,EnterprisePartner_49 Ltd,IT Managed Services,Singapore,Confidential,Tier 3 - Moderate,61728.67,210,Expired,Certified,None,1,6.78,risk@enterprisepa.com,TAX-101813
+VND-1050,EnterprisePartner_50 Ltd,FinTech & Payments,India,Internal,Tier 2 - High,163160.62,520,Valid,Certified,None,1,2.77,risk@enterprisepa.com,TAX-101850
+VND-1051,EnterprisePartner_51 Ltd,Logistics & Supply Chain,United States,,Tier 3 - Moderate,92703.71,210,Valid,Certified,Training/Fine-Tuning,0,23.48,risk@enterprisepa.com,TAX-101887
+VND-1052,EnterprisePartner_52 Ltd,Consulting & Advisory,United Kingdom,Restricted (PII/Financial),Tier 1 - Critical,371965.32,740,Valid,None,Internal Copilots,0,12.38,risk@enterprisepa.com,TAX-101924
+VND-1053,EnterprisePartner_53 Ltd,Facilities & Security,Germany,Confidential,Tier 3 - Moderate,195627.53,60,Valid,Certified,None,0,15.55,risk@enterprisepa.com,TAX-101961
+VND-1054,EnterprisePartner_54 Ltd,Cloud & SaaS,Singapore,Internal,Tier 2 - High,423775.34,120,Expired,Certified,None,0,6.93,risk@enterprisepa.com,TAX-101998
+VND-1055,EnterprisePartner_55 Ltd,IT Managed Services,India,Public,Tier 3 - Moderate,38140.12,120,Valid,Certified,Internal Copilots,1,10.03,risk@enterprisepa.com,TAX-102035
+VND-1056,EnterprisePartner_56 Ltd,FinTech & Payments,United States,Restricted (PII/Financial),Tier 1 - Critical,471604.84,25,Valid,None,Customer-Facing LLM,0,7.77,risk@enterprisepa.com,TAX-102072
+VND-1057,EnterprisePartner_57 Ltd,Logistics & Supply Chain,United Kingdom,Confidential,Tier 3 - Moderate,97856.26,120,Not Applicable,Certified,None,2,3.24,risk@enterprisepa.com,TAX-102109
+VND-1058,EnterprisePartner_58 Ltd,Consulting & Advisory,Germany,Internal,Tier 2 - High,64984.7,60,Valid,Certified,None,0,4.67,risk@enterprisepa.com,TAX-102146
+VND-1059,EnterprisePartner_59 Ltd,Facilities & Security,Singapore,Public,Tier 3 - Moderate,219593.93,390,Valid,Certified,Internal Copilots,0,4.02,risk@enterprisepa.com,TAX-102183
+VND-1001,FinBridge Ledger,IT Managed Services,United States,Confidential,Tier 3 - Moderate,336657.32,60,Valid,Certified,None,0,1.2,risk@finbridgeled.com,TAX-100037
+VND-1012,BrightPath Learning,Cloud & SaaS,United Kingdom,Restricted (PII/Financial),Tier 1 - Critical,233635.66,120,Pending,None,None,0,12.26,risk@brightpathle.com,TAX-100444

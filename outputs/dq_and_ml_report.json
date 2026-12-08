@@ -1,0 +1,47 @@
+{
+  "data_quality": {
+    "total_raw_records": 62,
+    "total_cleaned_vendors": 60,
+    "overall_dq_score": 84.73,
+    "dimension_scores": {
+      "completeness": 97.85,
+      "uniqueness": 96.77,
+      "validity": 91.94,
+      "timeliness": 58.06,
+      "consistency": 79.03
+    },
+    "issues_detected": {
+      "missing_field_instances": 8,
+      "missing_by_column": {
+        "vendor_id": 0,
+        "vendor_name": 0,
+        "data_classification": 5,
+        "risk_tier": 0,
+        "contact_email": 0,
+        "tax_registration_id": 3
+      },
+      "duplicate_vendor_ids": 2,
+      "duplicate_emails": 39,
+      "invalid_emails": 4,
+      "non_positive_acv_records": 1,
+      "acv_statistical_outliers": 2,
+      "stale_assessments_gt_365d": 26,
+      "governance_or_control_gaps": 13,
+      "orphaned_control_findings": 1
+    }
+  },
+  "ml_risk_model": {
+    "high_risk_threshold_score": 60,
+    "predicted_high_risk_count": 27,
+    "top_risk_drivers": {
+      "data_classification_Restricted (PII/Financial)": 0.2143,
+      "genai_usage_type_nan": 0.0855,
+      "sla_breach_pct": 0.0835,
+      "data_classification_Public": 0.0775,
+      "annual_contract_value_usd": 0.0694,
+      "days_since_last_assessment": 0.0678,
+      "genai_usage_type_Training/Fine-Tuning": 0.0508,
+      "iso27001_status_Expired": 0.0312
+    }
+  }
+}
